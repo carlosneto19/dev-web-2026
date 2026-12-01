@@ -173,7 +173,7 @@ article a
 
 aside
 {
-    banckground: var(--card-bg);
+    background: var(--card-bg);
     padding: 1.5rem;
     border-radius: var(--radius);
     display: flex;
