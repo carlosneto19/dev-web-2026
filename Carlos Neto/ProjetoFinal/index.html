@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Alberto dos Santos Neto | Portfólio</title>
+<meta name="description" content="Portfólio de Carlos Alberto dos Santos Neto, estudante de Análise e Desenvolvimento de Sistemas em Brasília.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="capa">
+  <header class="topo conteudo">
+    <a class="marca" href="#inicio">Carlos Neto</a>
+    <nav aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero conteudo">
+    <div class="hero-texto">
+      <p class="selo">Estudante de ADS no CEUB</p>
+      <h1>Carlos Alberto dos Santos Neto</h1>
+      <p class="lead">Aluno do 2º semestre de Análise e Desenvolvimento de Sistemas, em Brasília. Aprendo a transformar ideias em páginas e sistemas que funcionam.</p>
+      <div class="acoes">
+        <a class="botao" href="#projetos">Ver meus projetos</a>
+        <a class="botao contorno" href="#contato">Falar comigo</a>
+      </div>
+    </div>
+    <div class="foto">
+      <span aria-hidden="true">CN</span>
+      <img src="imagens/foto-perfil.jpg" alt="Foto de Carlos Alberto dos Santos Neto" onerror="this.remove()">
+    </div>
+  </section>
+</div>
+
+<main class="conteudo">
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <div class="sobre">
+      <div>
+        <p>Sou aluno do 2º semestre de ADS, na turma noturna do CEUB. Na faculdade estudo HTML, CSS, JavaScript, banco de dados com PostgreSQL, programação orientada a objetos e engenharia de requisitos.</p>
+        <p>Fora da sala, ajudo o meu pai em um laboratório de prótese dentária que atende dentistas de Brasília. Quero usar o que aprendo em ADS para melhorar o atendimento e a presença digital do laboratório.</p>
+      </div>
+      <div class="estudos">
+        <h3>O que estudo</h3>
+        <ul>
+          <li>POO</li><li>Desenvolvimento de interfaces</li><li>Banco de dados</li><li>Diálogo e Reflexões Éticas</li><li>Rede de computadores</li><li>Engenharia de requisitos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="cards">
+      <article class="card destaque">
+        <p class="pills"><span>Projeto pessoal</span><span>HTML</span></p>
+        <h3>Site do BioCeran</h3>
+        <p>Site do meu laboratório de prótese dentária, feito para apresentar os serviços aos dentistas de Brasília e levar o contato direto para o WhatsApp.</p>
+      </article>
+      <article class="card">
+        <p class="pills"><span>Atividade em sala</span><span>HTML</span><span>CSS</span></p>
+        <h3>Página do filme “Em busca da felicidade”</h3>
+        <p>Primeira atividade de Desenvolvimento de Interfaces, com a página montada só com HTML e CSS.</p>
+      </article>
+      <article class="card">
+        <p class="pills"><span>Atividade em sala</span></p>
+        <h3>Página da série Dexter</h3>
+        <p>Página sobre a série Dexter, feita em sala de aula.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p class="intro">Escreva sua mensagem abaixo. Ela abre no meu WhatsApp já preenchida.</p>
+    <div class="contato">
+      <form id="form-contato" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" autocomplete="name">
+        <span id="erro-nome" class="erro d-none">Informe seu nome.</span>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" autocomplete="email">
+        <span id="erro-email" class="erro d-none">Informe um e-mail com @.</span>
+
+        <label for="assunto">Assunto</label>
+        <input type="text" id="assunto">
+        <span id="erro-assunto" class="erro d-none">Informe o assunto.</span>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" rows="5"></textarea>
+        <span id="erro-mensagem" class="erro d-none">A mensagem precisa ter pelo menos 10 caracteres.</span>
+
+        <button type="submit" id="btn-whatsapp" class="botao whats">Enviar pelo WhatsApp</button>
+      </form>
+      <ul class="redes">
+        <li><span>E-mail</span><a href="mailto:ccarlosneto09@gmail.com">ccarlosneto09@gmail.com</a></li>
+        <li><span>GitHub</span><a href="https://github.com/carlosneto19" target="_blank" rel="noopener">github.com/carlosneto19</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/carlos-neto19" target="_blank" rel="noopener">linkedin.com/in/carlos-neto19</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="conteudo">© 2026 Carlos Alberto dos Santos Neto</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
